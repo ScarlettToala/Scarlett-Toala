@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio de Scarlett Toala, desarrolladora web Full Stack junior: proyectos con React, Vue, Node.js y PHP.">
     <meta name="theme-color" content="#0a0a0c">
-    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💜%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="css/style.css">
     <script>document.documentElement.classList.add('js');</script>
     <script src="js/main.js" defer></script>
@@ -27,9 +27,9 @@
             <ul class="nav-menu" id="menu-principal">
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#experiencia-laboral">Experiencia</a></li>
-                <li><a href="#skills">Stack</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#skills">Stack</a></li>
+                <li><a href="#experiencia-laboral">Experiencia</a></li>
                 <li><a href="#contacto">Contacto</a></li>
                 <li><a href="#curriculum">Currículum</a></li>
             </ul>
@@ -68,6 +68,261 @@
                 desarrolladora web para seguir creciendo hacia un perfil Full Stack.
             </p>
         </section>
+
+        <section id="proyectos" class="hidden">
+            <h2>Proyectos</h2>
+
+            <div class="filtros" role="group" aria-label="Filtrar proyectos">
+                <button type="button" data-filter="all" class="active" aria-pressed="true">Todos</button>
+                <button type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+                <button type="button" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+            </div>
+
+            <div class="grid-proyectos">
+
+                <article class="proyecto" data-category="fullstack">
+                    <div class="proyecto-info">
+                        <img src="src/img/interniaHome.webp" alt="Página principal de Internia" class="proyecto-img" loading="lazy">
+
+                        <h3 class="proyecto-titulo">Internia</h3>
+
+                        <p class="proyecto-stack">
+                            HTML · CSS · JS · NODE · VUE · POSTGRE SQL · SUPABASE · VERCEL
+                        </p>
+
+                        <p class="proyecto-desc">
+                            Plataforma desarrollada en equipo para el instituto: la comunicación entre el asesor de prácticas, las ofertas y el alumnado se hacía de forma dispersa. El alumnado se inscribe en las ofertas y el asesor ya tiene sus datos exactos para enviar el currículum directamente a la empresa. El asesor también publica y edita ofertas y actualiza su estado.
+                        </p>
+
+                        <p class="proyecto-desc">
+                            <strong>Mi parte:</strong> Desarrollé la creación y edición de ofertas para el administrador mediante una API con Node conectada a Supabase. En el frontend me encargué de adaptar el CSS, los formularios y la gestión de errores.
+                        </p>
+
+                        <p class="proyecto-desc">
+                            <strong>Reto:</strong> Coordinar el código del equipo, ya que algunas funcionalidades estaban en el mismo archivo y se pisaban los cambios. Lo resolvimos con Git, resolviendo conflictos mediante merge y rebase. También cuidamos la protección de datos: implementamos roles en Supabase y protegimos las rutas con autenticación.
+                        </p>
+                    </div>
+
+                    <div class="proyecto-links">
+                        <a href="https://github.com/yenevielroberts/Internia-Plataforma-de-practicas-profesionales.git" class="proyecto-btn secondary" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                        <a href="src/video/Internia.mp4" class="proyecto-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
+                    </div>
+                </article>
+
+                <article class="proyecto" data-category="fullstack">
+                    <div class="proyecto-info">
+                        <img src="src/img/Kntina.webp" alt="Página principal de Kntina" class="proyecto-img" loading="lazy">
+
+                        <h3 class="proyecto-titulo">Kntina</h3>
+
+                        <p class="proyecto-stack">
+                            HTML · CSS · JS · PHP · MySQL · LARAVEL · POSTMAN
+                        </p>
+
+                        <p class="proyecto-desc">
+                            Tienda online de comida para gatos que permite comprar según sus alergias e intolerancias. La desarrollé como prueba técnica para una empresa, con backend y frontend en Laravel, y probé la API con Postman. Sigue en desarrollo: lo último que añadí fue la selección de varias opciones a la vez y la combinación de tipos de comida con alérgenos.
+                        </p>
+
+                        <p class="proyecto-desc">
+                            <strong>Reto:</strong> Laravel no lo habíamos visto en clase, solo PHP. Aprendí el framework por mi cuenta con tutoriales, configuré mi entorno de desarrollo (PHP, Composer y Herd) y aprendí a usar Postman para probar la API. Pasé de no conocer ninguna de las dos herramientas a construir una aplicación funcional.
+                        </p>
+                    </div>
+
+                    <div class="proyecto-links">
+                        <a href="https://github.com/ScarlettToala/Kntina.git" class="proyecto-btn secondary" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                        <a href="src/video/Kntina.mp4" class="proyecto-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
+                    </div>
+                </article>
+
+                <article class="proyecto" data-category="fullstack">
+                    <div class="proyecto-info">
+                        <img src="src/img/CatalogoDeAnimales.webp" alt="Pantalla principal de la aplicación de gestión de animales" class="proyecto-img" loading="lazy">
+
+                        <h3 class="proyecto-titulo">Aplicación de Gestión de Animales</h3>
+
+                        <p class="proyecto-stack">
+                            VUE · QUASAR · NUXT 3 · DRIZZLE ORM · POSTGRE SQL · ANDROID (APK)
+                        </p>
+
+                        <p class="proyecto-desc">
+                            Aplicación web y móvil pensada para visitas a un zoo: permite registrar animales con foto, avistamiento y datos, organizados por categorías (arácnidos, mamíferos, insectos...). Frontend con Quasar/Vue y backend con Nuxt 3, usando Drizzle ORM y PostgreSQL. La compilé como app Android (APK).
+                        </p>
+
+                        <p class="proyecto-desc">
+                            <strong>Reto:</strong> Conectar Quasar con el backend de Nuxt y guardar las fotos subidas. Al ser un proyecto grande con muchas subcarpetas, tuve que organizar bien las rutas y los nombres de archivos para asociar correctamente fotos, animales y usuarios. Era tecnología nueva para mí. <strong>En desarrollo:</strong> el login ya funciona, y el siguiente paso es que cada usuario solo vea sus propios animales y fotos.
+                        </p>
+                    </div>
+
+                    <div class="proyecto-links">
+                        <a href="https://github.com/ScarlettToala/Proyecto-Quasar-frontend--Nuxt-backend-.git" class="proyecto-btn secondary" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                        <a href="src/video/CatalogoAnimales.mp4" class="proyecto-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
+                    </div>
+                </article>
+
+                <article class="proyecto" data-category="fullstack">
+                    <div class="proyecto-info">
+                        <img src="src/img/HundirLaFlota.png" alt="Página principal de Hundir la flota" class="proyecto-img" loading="lazy">
+
+                        <h3 class="proyecto-titulo">Hundir la flota</h3>
+
+                        <p class="proyecto-stack">
+                            HTML · CSS · JS · NODE
+                        </p>
+
+                        <p class="proyecto-desc">
+                            Juego clásico de Hundir la flota contra la CPU, conectado a un servidor Node. La partida se puede guardar: el servidor almacena el estado en un archivo JSON y entrega un ID con el que el jugador puede recuperarla más tarde. Estructuré la jugabilidad con una clase y usé el DOM para marcar los impactos en los barcos y mostrar el estado de la partida.
+                        </p>
+
+                        <p class="proyecto-desc">
+                            <strong>Reto:</strong> Diseñar la IA que juega como CPU y guardar y restaurar el estado completo de la partida desde un objeto JSON.
+                        </p>
+                    </div>
+
+                    <div class="proyecto-links">
+                        <a href="https://github.com/ScarlettToala/Hundir-La-Flota-2.0.git" class="proyecto-btn secondary" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                        <a href="src/video/HundirLaFlota.mp4" class="proyecto-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
+                    </div>
+                </article>
+
+                <article class="proyecto" data-category="frontend">
+                    <div class="proyecto-info">
+                        <img src="src/img/silpaza.webp" alt="Página principal de Silpaza" class="proyecto-img" loading="lazy">
+
+                        <h3 class="proyecto-titulo">Silpaza</h3>
+
+                        <p class="proyecto-stack">
+                            HTML · TAILWINDCSS · JS · REACT · VERCEL
+                        </p>
+
+                        <p class="proyecto-desc">
+                            Sitio de presentación para una pastelería, desarrollado con React y TailwindCSS y desplegado en Vercel. Los productos se cargan desde un archivo de datos (productosData.js) en lugar de escribirse a mano en el HTML. Incluye un login con rutas protegidas en el frontend para acceder al perfil de usuario; la idea inicial era añadir un carrito de compra.
+                        </p>
+
+                        <p class="proyecto-desc">
+                            <strong>Reto:</strong> Hacer el sitio accesible: etiquetas semánticas, contraste de colores adecuado y navegación completa con teclado, siguiendo las pautas WCAG 2.2 (nivel AA). Lo revisé con Lighthouse, WAVE y el comprobador de contraste de WebAIM.
+                        </p>
+                    </div>
+
+                    <div class="proyecto-links">
+                        <a href="https://silpaza-bka4.vercel.app/home" class="proyecto-btn" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Ver demo en vivo</a>
+                        <a href="https://github.com/ScarlettToala/Silpaza.git" class="proyecto-btn secondary" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                        <a href="src/video/Silpaza.mp4" class="proyecto-btn secondary" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Stack Tecnológico</h2>
+
+            <p class="skills-subtitle">
+                Tecnologías y herramientas con las que desarrollo aplicaciones web modernas.
+            </p>
+
+            <!-- Lenguajes -->
+            <h3 class="skills-category">Lenguajes de programación</h3>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <img src="src/img/html-5.webp" class="icon" alt="" loading="lazy">
+                    <span>HTML5</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="src/img/CSS.webp" class="icon" alt="" loading="lazy">
+                    <span>CSS3</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="src/img/JS.webp" class="icon" alt="" loading="lazy">
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="src/img/php.webp" class="icon" alt="" loading="lazy">
+                    <span>PHP</span>
+                </div>
+
+            </div>
+
+            <!-- Frameworks y Librerías -->
+            <h3 class="skills-category">Frameworks y Librerías</h3>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <img src="src/img/react.webp" class="icon" alt="" loading="lazy">
+                    <span>React</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="src/img/vue.webp" class="icon" alt="" loading="lazy">
+                    <span>Vue.js</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="src/img/node.webp" class="icon" alt="" loading="lazy">
+                    <span>Node.js</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="src/img/Wordpress_Blue_logo.webp" class="icon" alt="" loading="lazy">
+                    <span>WordPress</span>
+                </div>
+
+            </div>
+
+            <!-- Bases de datos -->
+            <h3 class="skills-category">Bases de datos</h3>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <img src="src/img/postgreSQL.webp" class="icon" alt="" loading="lazy">
+                    <span>PostgreSQL</span>
+                </div>
+
+                <!--
+                <div class="skill-card">
+                    <img src="src/img/mysql.webp" class="icon" alt="" loading="lazy">
+                    <span>MySQL</span>
+                </div>
+                -->
+
+            </div>
+
+            <!-- Herramientas -->
+            <h3 class="skills-category">Herramientas</h3>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <img src="src/img/github.webp" class="icon" alt="" loading="lazy">
+                    <span>GitHub</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="src/img/Figma.webp" class="icon" alt="" loading="lazy">
+                    <span>Figma</span>
+                </div>
+
+            </div>
+
+        </section>
+
 
         <section id="experiencia-laboral">
             <h2>Experiencia laboral</h2>
@@ -269,254 +524,6 @@
 
         </section>
 
-        <section id="skills">
-            <h2>Stack Tecnológico</h2>
-
-            <p class="skills-subtitle">
-                Tecnologías y herramientas con las que desarrollo aplicaciones web modernas.
-            </p>
-
-            <!-- Lenguajes -->
-            <h3 class="skills-category">Lenguajes de programación</h3>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <img src="src/img/html-5.webp" class="icon" alt="" loading="lazy">
-                    <span>HTML5</span>
-                </div>
-
-                <div class="skill-card">
-                    <img src="src/img/CSS.webp" class="icon" alt="" loading="lazy">
-                    <span>CSS3</span>
-                </div>
-
-                <div class="skill-card">
-                    <img src="src/img/JS.webp" class="icon" alt="" loading="lazy">
-                    <span>JavaScript</span>
-                </div>
-
-                <div class="skill-card">
-                    <img src="src/img/php.webp" class="icon" alt="" loading="lazy">
-                    <span>PHP</span>
-                </div>
-
-            </div>
-
-            <!-- Frameworks y Librerías -->
-            <h3 class="skills-category">Frameworks y Librerías</h3>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <img src="src/img/react.webp" class="icon" alt="" loading="lazy">
-                    <span>React</span>
-                </div>
-
-                <div class="skill-card">
-                    <img src="src/img/vue.webp" class="icon" alt="" loading="lazy">
-                    <span>Vue.js</span>
-                </div>
-
-                <div class="skill-card">
-                    <img src="src/img/node.webp" class="icon" alt="" loading="lazy">
-                    <span>Node.js</span>
-                </div>
-
-                <div class="skill-card">
-                    <img src="src/img/Wordpress_Blue_logo.webp" class="icon" alt="" loading="lazy">
-                    <span>WordPress</span>
-                </div>
-
-            </div>
-
-            <!-- Bases de datos -->
-            <h3 class="skills-category">Bases de datos</h3>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <img src="src/img/postgreSQL.webp" class="icon" alt="" loading="lazy">
-                    <span>PostgreSQL</span>
-                </div>
-
-                <!--
-                <div class="skill-card">
-                    <img src="src/img/mysql.webp" class="icon" alt="" loading="lazy">
-                    <span>MySQL</span>
-                </div>
-                -->
-
-            </div>
-
-            <!-- Herramientas -->
-            <h3 class="skills-category">Herramientas</h3>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <img src="src/img/icono-github.webp" class="icon" alt="" loading="lazy">
-                    <span>GitHub</span>
-                </div>
-
-                <div class="skill-card">
-                    <img src="src/img/Figma.webp" class="icon" alt="" loading="lazy">
-                    <span>Figma</span>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section id="proyectos" class="hidden">
-            <h2>Proyectos</h2>
-
-            <div class="filtros" role="group" aria-label="Filtrar proyectos">
-                <button type="button" data-filter="all" class="active" aria-pressed="true">Todos</button>
-                <button type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
-                <button type="button" data-filter="backend" aria-pressed="false">Backend</button>
-            </div>
-
-            <div class="grid-proyectos">
-
-                <article class="proyecto" data-category="backend">
-                    <div class="proyecto-info">
-                        <img src="src/img/interniaHome.webp" alt="Página principal de Internia" class="proyecto-img"
-                            loading="lazy">
-
-                        <h3 class="proyecto-titulo">Internia</h3>
-
-                        <p class="proyecto-stack">
-                            HTML · CSS · JS · NODE · VUE · POSTGRE SQL · SUPABASE · VERCEL
-                        </p>
-
-                        <p class="proyecto-desc">
-                            Internia es una plataforma que centraliza la gestión de prácticas profesionales,
-                            facilitando la conexión entre estudiantes de Formación Profesional y centros educativos.
-                            Permite publicar, administrar y dar seguimiento a ofertas de prácticas de forma más
-                            eficiente y transparente.
-                        </p>
-                    </div>
-
-                    <div class="proyecto-links">
-                        <a href="https://github.com/yenevielroberts/Internia-Plataforma-de-practicas-profesionales.git"
-                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><i
-                                class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/Internia.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver demo</a>
-                    </div>
-                </article>
-
-                <article class="proyecto" data-category="backend">
-                    <div class="proyecto-info">
-                        <img src="src/img/Kntina.webp" alt="Página principal de Kntina" class="proyecto-img"
-                            loading="lazy">
-
-                        <h3 class="proyecto-titulo">Kntina</h3>
-
-                        <p class="proyecto-stack">
-                            HTML · CSS · JS · PHP · MySQL · Laravel
-                        </p>
-
-                        <p class="proyecto-desc">
-                            Kntina es una página de ventas desarrollada con PHP y su propia API.
-                            Utiliza el framework Laravel, animaciones CSS y JavaScript
-                            para mejorar la experiencia de usuario.
-                        </p>
-                    </div>
-
-                    <div class="proyecto-links">
-                        <a href="https://github.com/ScarlettToala/Kntina.git" class="proyecto-btn secondary"
-                            target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-code"
-                                aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/Kntina.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver demo</a>
-                    </div>
-                </article>
-
-                <article class="proyecto" data-category="frontend">
-                    <div class="proyecto-info">
-                        <img src="src/img/CatalogoDeAnimales.webp"
-                            alt="Pantalla principal de la aplicación de gestión de animales" class="proyecto-img"
-                            loading="lazy">
-
-                        <h3 class="proyecto-titulo">Aplicación de Gestión de Animales</h3>
-
-                        <p class="proyecto-stack">
-                            VUE · QUASAR · HTML · JS · CSS · NUXT 3 · DRIZZLE ORM · POSTGRE SQL
-                        </p>
-
-                        <p class="proyecto-desc">
-                            Una aplicación móvil y web completa para la gestión de animales. Utiliza Quasar en el
-                            frontend y Nuxt 3 en el backend, con Drizzle ORM para la base de datos.
-                        </p>
-                    </div>
-
-                    <div class="proyecto-links">
-                        <a href="https://github.com/ScarlettToala/Proyecto-Quasar-frontend--Nuxt-backend-.git"
-                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><i
-                                class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/CatalogoAnimales.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver demo</a>
-                    </div>
-                </article>
-
-                <article class="proyecto" data-category="frontend">
-                    <div class="proyecto-info">
-                        <img src="src/img/HundirLaFlota.png" alt="Página principal de Hundir la flota"
-                            class="proyecto-img" loading="lazy">
-
-                        <h3 class="proyecto-titulo">Hundir la flota</h3>
-
-                        <p class="proyecto-stack">
-                            HTML · CSS · JS · Node
-                        </p>
-
-                        <p class="proyecto-desc">
-                            Un clásico juego de Hundir la flota desarrollado con JavaScript y Node.js.
-                            Permite a un jugador enfrentarse a la IA en tiempo real.
-                        </p>
-                    </div>
-
-                    <div class="proyecto-links">
-                        <a href="https://github.com/ScarlettToala/Hundir-La-Flota-2.0.git"
-                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><i
-                                class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/HundirLaFlota.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver demo</a>
-                    </div>
-                </article>
-
-                <article class="proyecto" data-category="frontend">
-                    <div class="proyecto-info">
-                        <img src="src/img/silpaza.webp" alt="Página principal de Silpaza" class="proyecto-img"
-                            loading="lazy">
-
-                        <h3 class="proyecto-titulo">Silpaza</h3>
-
-                        <p class="proyecto-stack">
-                            HTML · TailwindCSS · JS · Node · REACT
-                        </p>
-
-                        <p class="proyecto-desc">
-                            Mi proyecto favorito: una tienda online llamada Silpaza, inspirada en un proyecto
-                            personal.
-                        </p>
-                    </div>
-
-                    <div class="proyecto-links">
-                        <a href="https://github.com/ScarlettToala/Silpaza.git" class="proyecto-btn secondary"
-                            target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-code"
-                                aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/Silpaza.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver demo</a>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
         <section id="contacto" class="hidden">
             <h2>¿Hablamos?</h2>
 
@@ -562,7 +569,7 @@
                         loading="lazy">
                     </iframe>
                 </div>
-                <p class="cv-note">Si el PDF n o se muestra en móvil, usa el botón "Descargar CV" o ábrelo en el
+                <p class="cv-note">Si el PDF no se muestra en móvil, usa el botón "Descargar CV" o ábrelo en el
                     navegador.</p>
             </div>
         </section>
