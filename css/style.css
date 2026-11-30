@@ -1,18 +1,8 @@
 /* =========================================
-   FUENTES
-   (Si prefieres, mueve este @import a un <link> en el <head> del HTML
-   para que cargue más rápido)
-========================================= */
-
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
-
-
-/* =========================================
    VARIABLES
 ========================================= */
 
 :root {
-    /* El rosa pasa a ser un acento puntual; el violeta y los blancos llevan el peso */
     --primary: #ff69b4;
     --primary-light: #ffb3e6;
 
@@ -20,6 +10,7 @@
     --secondary-light: #e9d5ff;
 
     --accent: #a855f7;
+    --accent-strong: #7e22ce;
 
     --background: #0a0a0c;
     --surface: #16161a;
@@ -32,7 +23,7 @@
     --border-soft: rgba(255, 255, 255, 0.08);
     --border-accent: rgba(192, 132, 252, 0.25);
 
-    --font-heading: "Space Grotesk", "JetBrains Mono", system-ui, sans-serif;
+    --font-heading: "Space Grotesk", system-ui, sans-serif;
     --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
     --radius: 14px;
@@ -61,8 +52,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Antes "span" estaba en esta regla y aplicaba la fuente de títulos
-   a todos los span (empresa, duración...). Ahora solo títulos. */
 h1,
 h2,
 h3,
@@ -210,7 +199,7 @@ nav a:hover {
 }
 
 .menu-toggle.active {
-    background: var(--accent);
+    background: var(--accent-strong);
     color: white;
 }
 
@@ -266,7 +255,6 @@ body::before {
     padding: 0 1.25rem;
 }
 
-/* H1 más grande para que funcione como titular de verdad */
 .hero h1 {
     font-size: clamp(2rem, 6vw, 3.5rem);
 
@@ -286,7 +274,6 @@ body::before {
     margin-bottom: 2rem;
 }
 
-/* Foto integrada con la paleta: aro violeta + brillo suave */
 .foto-perfil {
     width: 120px;
     height: 120px;
@@ -322,7 +309,6 @@ section {
     padding: clamp(3rem, 6vw, 5rem) 1.25rem;
 }
 
-/* Separador sutil entre secciones para marcar el ritmo */
 main > section + section {
     border-top: 1px solid var(--border-soft);
 }
@@ -354,7 +340,6 @@ main > section + section {
     text-underline-offset: 6px;
 }
 
-/* Texto largo: alineado a la izquierda y con ancho limitado para leerse bien */
 #sobre-mi p {
     background: var(--surface);
 
@@ -417,7 +402,6 @@ main > section + section {
         0 0 50px rgba(168, 85, 247, 0.1);
 }
 
-/* Títulos en blanco; el rosa queda para lo accionable */
 .experiencia-puesto {
     color: var(--text);
 
@@ -476,9 +460,7 @@ main > section + section {
 }
 
 
-/* --- Jerarquía visual ---
-   La primera experiencia (WordPress, la técnica) destaca con una barra
-   lateral violeta. Las otras dos (atención al cliente) se ven más discretas. */
+/* --- Jerarquía visual ---*/
 
 .experiencia-contenedor:first-of-type .experiencia-item {
     border-left: 4px solid var(--accent);
@@ -511,7 +493,6 @@ main > section + section {
 }
 
 
-/* Contenido oculto (lo controla la clase .active de .experiencia-item) */
 
 .experience-more {
     display: none;
@@ -602,7 +583,7 @@ main > section + section {
 
 .filtros button:hover,
 .filtros button.active {
-    background: var(--accent);
+    background: var(--accent-strong);
 }
 
 .filtros button:hover {
@@ -616,13 +597,6 @@ main > section + section {
     transform: translateY(0);
 }
 
-.grid-proyectos {
-    display: grid;
-
-    grid-template-columns: 1fr;
-
-    gap: 1.5rem;
-}
 
 .proyecto {
     background: var(--surface);
@@ -717,7 +691,7 @@ main > section + section {
     background:
         linear-gradient(135deg,
             var(--primary),
-            var(--accent));
+            var(--accent-strong));
 
     color: white;
     border-radius: 8px;
@@ -749,11 +723,36 @@ main > section + section {
     color: var(--primary);
 }
 
+.proyecto-mas summary {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: fit-content;
+    min-height: 44px;
+    color: var(--secondary);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+.proyecto-mas summary::-webkit-details-marker { display: none; }
+.proyecto-mas summary:hover { text-decoration: underline; }
+.proyecto-mas summary .ico { transition: transform 0.3s; }
+.proyecto-mas[open] summary .ico { transform: rotate(180deg); }
+
+.proyecto-mas .si-abierto { display: none; }
+.proyecto-mas[open] .si-abierto { display: inline; }
+.proyecto-mas[open] .si-cerrado { display: none; }
+
+.proyecto-extra {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-top: 0.5rem;
+}
 
 /* =========================================
    BOTONES INICIO
-   Jerarquía: el primero ("Ver Proyectos") es el principal con degradado;
-   el segundo ("Descargar CV") es secundario, solo con borde.
 ========================================= */
 
 .btn-container {
@@ -788,7 +787,7 @@ main > section + section {
     background:
         linear-gradient(135deg,
             var(--primary),
-            var(--accent));
+            var(--accent-strong));
 
     color: white;
 
@@ -838,7 +837,6 @@ main > section + section {
 
 /* =========================================
    CONTACTO
-   Tarjetas sobrias: el acento solo aparece en el hover.
 ========================================= */
 
 #contacto {
@@ -899,11 +897,6 @@ main > section + section {
 
     box-shadow:
         0 10px 26px rgba(255, 105, 180, 0.15);
-}
-
-#contacto .btn img {
-    width: 28px;
-    height: 28px;
 }
 
 
@@ -984,7 +977,6 @@ main > section + section {
     gap: 1rem;
 }
 
-/* Fondo igual que las demás tarjetas, ya no es el elemento más rosa de la web */
 .skill-card {
     background: var(--surface);
 
@@ -1131,7 +1123,6 @@ main > section + section {
         0 6px 20px rgba(0, 0, 0, 0.25);
 }
 
-/* Texto oscuro sobre rosa con mejor contraste que antes (#1f2937) */
 .btn-secondary {
     background: var(--primary);
 
@@ -1196,8 +1187,6 @@ main > section + section {
     margin-top: 0.5rem;
 }
 
-/* En móvil el visor de PDF suele verse mal: se oculta y se usan los botones.
-   Si prefieres mantenerlo, borra este bloque. */
 @media (max-width: 767px) {
 
     .cv-container {
@@ -1205,6 +1194,101 @@ main > section + section {
     }
 }
 
+/*EXTRAS*/
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.experience-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 44px;
+}
+.experience-toggle .ico { transition: transform 0.3s; }
+.experience-toggle[aria-expanded="true"] .ico { transform: rotate(180deg); }
+
+
+/* ============ AJUSTES RESPONSIVE ============ */
+
+/* MÓVIL (base, menos de 768px) */
+.hero-section { min-height: 90vh; min-height: 90svh; }
+
+/* Si el menú es más alto que la pantalla (móvil apaisado), hace scroll */
+.nav-menu {
+    max-height: calc(100vh - 4.5rem);
+    max-height: calc(100dvh - 4.5rem);
+    overflow-y: auto;
+}
+.menu-toggle { min-width: 44px; min-height: 44px; }
+
+.proyecto-img { height: auto; aspect-ratio: 16 / 9; }
+
+/* Flex en vez de grid: la última tarjeta queda centrada si sobra una */
+.grid-proyectos {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.proyecto { flex: 1 1 100%; min-width: 0; }
+
+/* En pantallas táctiles no hay "hover": evita tarjetas que se quedan levantadas */
+@media (hover: none) {
+    .proyecto:hover, .skill-card:hover, .experiencia-item:hover,
+    .btn-inicio:hover, .proyecto-btn:hover, #contacto .btn:hover,
+    .btn-primary:hover, .btn-secondary:hover {
+        transform: none;
+    }
+}
+
+/* TABLET (768px o más) */
+@media (min-width: 768px) {
+    h2 { font-size: 2rem; }
+
+    .nav-menu { max-height: none; overflow: visible; }
+
+    .proyecto { flex: 0 1 calc(50% - 0.75rem); }
+
+    #contacto {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 1rem;
+    }
+    #contacto h2 { flex-basis: 100%; }
+}
+
+/* ESCRITORIO (1024px o más) */
+@media (min-width: 1024px) {
+    h2 { font-size: 2.25rem; }
+
+    #proyectos { max-width: 1200px; }
+    .proyecto { flex: 0 1 calc(33.333% - 1rem); }
+    .proyecto-img { aspect-ratio: 16 / 10; }
+}
+
+
+.ico {
+    width: 1.1em;
+    height: 1.1em;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
 
 /* =========================================
    FOOTER
@@ -1327,16 +1411,13 @@ footer {
 
     /* Proyectos */
 
-    .grid-proyectos {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
     .proyecto {
-        padding: 1.5rem;
+        flex: 1 1 9rem;
     }
 
     .proyecto-links {
         flex-direction: row;
+        flex-wrap: wrap; 
     }
 
     .proyecto-btn {
@@ -1420,10 +1501,6 @@ footer {
 
     .nav-menu {
         gap: 2rem;
-    }
-
-    .grid-proyectos {
-        grid-template-columns: repeat(3, 1fr);
     }
 
     .cv-iframe {

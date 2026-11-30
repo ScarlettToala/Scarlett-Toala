@@ -41,10 +41,17 @@ botonesFiltro.forEach(boton => {
         });
 
         // Mostrar / ocultar proyectos
+        const estado = document.getElementById('estado-filtro');
+        let visibles = 0;
+
         proyectos.forEach(proyecto => {
             const visible = filtro === 'all' || proyecto.dataset.category === filtro;
             proyecto.style.display = visible ? '' : 'none';
+            if (visible) visibles++;
         });
+
+        estado.textContent = `Mostrando ${visibles} ${visibles === 1 ? 'proyecto' : 'proyectos'}`;
+
     });
 });
 
@@ -91,15 +98,21 @@ document.addEventListener('keydown', e => {
 
 document.querySelectorAll('.experience-toggle').forEach(button => {
     const card = button.closest('.experiencia-item');
+    const texto = button.querySelector('.toggle-text');
 
     button.setAttribute('aria-expanded', 'false');
 
     button.addEventListener('click', () => {
         const abierto = card.classList.toggle('active');
-
         button.setAttribute('aria-expanded', String(abierto));
-        button.innerHTML = abierto
-            ? 'Ver menos <i class="fa-solid fa-arrow-up-long" aria-hidden="true"></i>'
-            : 'Ver más <i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i>';
+        texto.textContent = abierto ? 'Ver menos' : 'Ver más';
     });
+});
+
+/* AVISO */
+document.querySelectorAll('a[target="_blank"]').forEach(enlace => {
+    const aviso = document.createElement('span');
+    aviso.className = 'visually-hidden';
+    aviso.textContent = ' (se abre en una pestaña nueva)';
+    enlace.append(aviso);
 });

@@ -5,16 +5,58 @@
     <meta charset="UTF-8">
     <title>Portfolio | Scarlett Toala</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Scarlett Toala, desarrolladora web Full Stack junior: proyectos con React, Vue, Node.js y PHP.">
+    <meta name="description"
+        content="Portfolio de Scarlett Toala, desarrolladora web Full Stack junior: proyectos con React, Vue, Node.js y PHP.">
     <meta name="theme-color" content="#0a0a0c">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💜%3C/text%3E%3C/svg%3E">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💜%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="css/style.css">
     <script>document.documentElement.classList.add('js');</script>
     <script src="js/main.js" defer></script>
-    <script src="https://kit.fontawesome.com/52e9444a33.js" crossorigin="anonymous" defer></script>
 </head>
 
 <body>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-eye" viewBox="0 0 24 24">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+            <circle cx="12" cy="12" r="3" />
+        </symbol>
+        <symbol id="i-download" viewBox="0 0 24 24">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 24 24">
+            <polyline points="16 18 22 12 16 6" />
+            <polyline points="8 6 2 12 8 18" />
+        </symbol>
+        <symbol id="i-film" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18" />
+            <line x1="7" y1="2" x2="7" y2="22" />
+            <line x1="17" y1="2" x2="17" y2="22" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <line x1="2" y1="7" x2="7" y2="7" />
+            <line x1="2" y1="17" x2="7" y2="17" />
+            <line x1="17" y1="17" x2="22" y2="17" />
+            <line x1="17" y1="7" x2="22" y2="7" />
+        </symbol>
+        <symbol id="i-external" viewBox="0 0 24 24">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+        </symbol>
+        <symbol id="i-file" viewBox="0 0 24 24">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+            <line x1="16" y1="17" x2="8" y2="17" />
+        </symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24">
+            <polyline points="6 9 12 15 18 9" />
+        </symbol>
+    </svg>
 
     <header id="inicio" class="hero-section">
 
@@ -39,16 +81,19 @@
             <img src="src/img/FotoScarlett.jpg" alt="Foto de Scarlett Toala" class="foto-perfil" width="150"
                 height="150">
 
-            <h1><span class="highlight">Desarrolladora Web Full Stack</span> Junior</h1>
-            <p>Especializada en crear aplicaciones web modernas con React, Vue, Node.js y PHP. Me apasiona desarrollar
-                interfaces intuitivas y seguir aprendiendo nuevas tecnologías.</p>
+            <h1><span class="highlight">Desarrolladora Web</span> Junior</h1>
+            <p>Con base en JavaScript y experiencia en React, Vue y Node. Me apasiona desarrollar interfaces intuitivas
+                y seguir aprendiendo nuevas tecnologías.</p>
 
             <div class="btn-container">
-                <a href="#proyectos" class="btn-inicio"><i class="fa-regular fa-eye" aria-hidden="true"></i> Ver
+                <a href="#proyectos" class="btn-inicio"><svg class="ico" aria-hidden="true">
+                        <use xlink:href="#i-eye"></use>
+                    </svg> Ver
                     Proyectos</a>
 
-                <a href="src/CV-ScarlettToala.pdf" class="btn-inicio" download><i
-                        class="fa-solid fa-arrow-down-long" aria-hidden="true"></i>
+                <a href="src/CV-ScarlettToala.pdf" class="btn-inicio" download><svg class="ico" aria-hidden="true">
+                        <use xlink:href="#i-download" />
+                    </svg>
                     Descargar CV
                 </a>
             </div>
@@ -61,11 +106,9 @@
         <section id="sobre-mi">
             <h2>Sobre mí</h2>
             <p>
-                Soy desarrolladora de aplicaciones web recién graduada, apasionada por el desarrollo frontend y la
-                creación de experiencias web intuitivas. Durante mi formación y prácticas he trabajado con distintas
-                tecnologías y herramientas del ecosistema web, además de desarrollar proyectos personales para seguir
-                aprendiendo y mejorando mis habilidades. Actualmente busco una oportunidad profesional como
-                desarrolladora web para seguir creciendo hacia un perfil Full Stack.
+                Soy desarrolladora de aplicaciones web recién graduada. Cada aplicación es un reto nuevo, y lo que más
+                disfruto es dar solución a una necesidad real. Busco mi primera oportunidad profesional para seguir
+                creciendo.
             </p>
         </section>
 
@@ -73,6 +116,8 @@
             <h2>Proyectos</h2>
 
             <div class="filtros" role="group" aria-label="Filtrar proyectos">
+                <p class="visually-hidden" id="estado-filtro" role="status" aria-live="polite"></p>
+
                 <button type="button" data-filter="all" class="active" aria-pressed="true">Todos</button>
                 <button type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
                 <button type="button" data-filter="fullstack" aria-pressed="false">Full Stack</button>
@@ -82,7 +127,8 @@
 
                 <article class="proyecto" data-category="fullstack">
                     <div class="proyecto-info">
-                        <img src="src/img/interniaHome.webp" alt="Página principal de Internia" class="proyecto-img" loading="lazy">
+                        <img src="src/img/interniaHome.webp" alt="Página principal de Internia" class="proyecto-img"
+                            loading="lazy">
 
                         <h3 class="proyecto-titulo">Internia</h3>
 
@@ -91,110 +137,56 @@
                         </p>
 
                         <p class="proyecto-desc">
-                            Plataforma desarrollada en equipo para el instituto: la comunicación entre el asesor de prácticas, las ofertas y el alumnado se hacía de forma dispersa. El alumnado se inscribe en las ofertas y el asesor ya tiene sus datos exactos para enviar el currículum directamente a la empresa. El asesor también publica y edita ofertas y actualiza su estado.
+                            Plataforma desarrollada en equipo para el instituto: la comunicación entre el asesor de
+                            prácticas, las ofertas y el alumnado se hacía de forma dispersa. El alumnado se inscribe en
+                            las ofertas y el asesor ya tiene sus datos exactos para enviar el currículum directamente a
+                            la empresa. El asesor también publica y edita ofertas y actualiza su estado.
                         </p>
 
-                        <p class="proyecto-desc">
-                            <strong>Mi parte:</strong> Desarrollé la creación y edición de ofertas para el administrador mediante una API con Node conectada a Supabase. En el frontend me encargué de adaptar el CSS, los formularios y la gestión de errores.
-                        </p>
-
-                        <p class="proyecto-desc">
-                            <strong>Reto:</strong> Coordinar el código del equipo, ya que algunas funcionalidades estaban en el mismo archivo y se pisaban los cambios. Lo resolvimos con Git, resolviendo conflictos mediante merge y rebase. También cuidamos la protección de datos: implementamos roles en Supabase y protegimos las rutas con autenticación.
-                        </p>
+                        <details class="proyecto-mas">
+                            <summary>
+                                <span class="si-cerrado">Ver más</span>
+                                <span class="si-abierto">Ver menos</span>
+                                <span class="visually-hidden"> sobre Internia</span>
+                                <svg class="ico" aria-hidden="true" focusable="false">
+                                    <use href="#i-chevron" />
+                                </svg>
+                            </summary>
+                            <div class="proyecto-extra">
+                                <p class="proyecto-desc"><strong>Mi parte:</strong> Desarrollé la creación y edición de
+                                    ofertas para el administrador
+                                    mediante una API con Node conectada a Supabase. En el frontend me encargué de
+                                    adaptar el
+                                    CSS, los formularios y la gestión de errores.</p>
+                                <p class="proyecto-desc"><strong>Reto:</strong> Coordinar el código del equipo, ya que
+                                    algunas funcionalidades
+                                    estaban en el mismo archivo y se pisaban los cambios. Lo resolvimos con Git,
+                                    resolviendo
+                                    conflictos mediante merge y rebase. También cuidamos la protección de datos:
+                                    implementamos
+                                    roles en Supabase y protegimos las rutas con autenticación.
+                                </p>
+                            </div>
+                        </details>
                     </div>
 
                     <div class="proyecto-links">
-                        <a href="https://github.com/yenevielroberts/Internia-Plataforma-de-practicas-profesionales.git" class="proyecto-btn secondary" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                        <a href="https://github.com/yenevielroberts/Internia-Plataforma-de-practicas-profesionales.git"
+                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><svg class="ico"
+                                aria-hidden="true">
+                                <use xlink:href="#i-code"></use>
+                            </svg> Ver código</a>
                         <a href="src/video/Internia.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
-                    </div>
-                </article>
-
-                <article class="proyecto" data-category="fullstack">
-                    <div class="proyecto-info">
-                        <img src="src/img/Kntina.webp" alt="Página principal de Kntina" class="proyecto-img" loading="lazy">
-
-                        <h3 class="proyecto-titulo">Kntina</h3>
-
-                        <p class="proyecto-stack">
-                            HTML · CSS · JS · PHP · MySQL · LARAVEL · POSTMAN
-                        </p>
-
-                        <p class="proyecto-desc">
-                            Tienda online de comida para gatos que permite comprar según sus alergias e intolerancias. La desarrollé como prueba técnica para una empresa, con backend y frontend en Laravel, y probé la API con Postman. Sigue en desarrollo: lo último que añadí fue la selección de varias opciones a la vez y la combinación de tipos de comida con alérgenos.
-                        </p>
-
-                        <p class="proyecto-desc">
-                            <strong>Reto:</strong> Laravel no lo habíamos visto en clase, solo PHP. Aprendí el framework por mi cuenta con tutoriales, configuré mi entorno de desarrollo (PHP, Composer y Herd) y aprendí a usar Postman para probar la API. Pasé de no conocer ninguna de las dos herramientas a construir una aplicación funcional.
-                        </p>
-                    </div>
-
-                    <div class="proyecto-links">
-                        <a href="https://github.com/ScarlettToala/Kntina.git" class="proyecto-btn secondary" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/Kntina.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
-                    </div>
-                </article>
-
-                <article class="proyecto" data-category="fullstack">
-                    <div class="proyecto-info">
-                        <img src="src/img/CatalogoDeAnimales.webp" alt="Pantalla principal de la aplicación de gestión de animales" class="proyecto-img" loading="lazy">
-
-                        <h3 class="proyecto-titulo">Aplicación de Gestión de Animales</h3>
-
-                        <p class="proyecto-stack">
-                            VUE · QUASAR · NUXT 3 · DRIZZLE ORM · POSTGRE SQL · ANDROID (APK)
-                        </p>
-
-                        <p class="proyecto-desc">
-                            Aplicación web y móvil pensada para visitas a un zoo: permite registrar animales con foto, avistamiento y datos, organizados por categorías (arácnidos, mamíferos, insectos...). Frontend con Quasar/Vue y backend con Nuxt 3, usando Drizzle ORM y PostgreSQL. La compilé como app Android (APK).
-                        </p>
-
-                        <p class="proyecto-desc">
-                            <strong>Reto:</strong> Conectar Quasar con el backend de Nuxt y guardar las fotos subidas. Al ser un proyecto grande con muchas subcarpetas, tuve que organizar bien las rutas y los nombres de archivos para asociar correctamente fotos, animales y usuarios. Era tecnología nueva para mí. <strong>En desarrollo:</strong> el login ya funciona, y el siguiente paso es que cada usuario solo vea sus propios animales y fotos.
-                        </p>
-                    </div>
-
-                    <div class="proyecto-links">
-                        <a href="https://github.com/ScarlettToala/Proyecto-Quasar-frontend--Nuxt-backend-.git" class="proyecto-btn secondary" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/CatalogoAnimales.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
-                    </div>
-                </article>
-
-                <article class="proyecto" data-category="fullstack">
-                    <div class="proyecto-info">
-                        <img src="src/img/HundirLaFlota.png" alt="Página principal de Hundir la flota" class="proyecto-img" loading="lazy">
-
-                        <h3 class="proyecto-titulo">Hundir la flota</h3>
-
-                        <p class="proyecto-stack">
-                            HTML · CSS · JS · NODE
-                        </p>
-
-                        <p class="proyecto-desc">
-                            Juego clásico de Hundir la flota contra la CPU, conectado a un servidor Node. La partida se puede guardar: el servidor almacena el estado en un archivo JSON y entrega un ID con el que el jugador puede recuperarla más tarde. Estructuré la jugabilidad con una clase y usé el DOM para marcar los impactos en los barcos y mostrar el estado de la partida.
-                        </p>
-
-                        <p class="proyecto-desc">
-                            <strong>Reto:</strong> Diseñar la IA que juega como CPU y guardar y restaurar el estado completo de la partida desde un objeto JSON.
-                        </p>
-                    </div>
-
-                    <div class="proyecto-links">
-                        <a href="https://github.com/ScarlettToala/Hundir-La-Flota-2.0.git" class="proyecto-btn secondary" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/HundirLaFlota.mp4" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
+                            rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-film"></use>
+                            </svg> Ver vídeo</a>
                     </div>
                 </article>
 
                 <article class="proyecto" data-category="frontend">
                     <div class="proyecto-info">
-                        <img src="src/img/silpaza.webp" alt="Página principal de Silpaza" class="proyecto-img" loading="lazy">
+                        <img src="src/img/silpaza.webp" alt="Página principal de Silpaza" class="proyecto-img"
+                            loading="lazy">
 
                         <h3 class="proyecto-titulo">Silpaza</h3>
 
@@ -203,21 +195,192 @@
                         </p>
 
                         <p class="proyecto-desc">
-                            Sitio de presentación para una pastelería, desarrollado con React y TailwindCSS y desplegado en Vercel. Los productos se cargan desde un archivo de datos (productosData.js) en lugar de escribirse a mano en el HTML. Incluye un login con rutas protegidas en el frontend para acceder al perfil de usuario; la idea inicial era añadir un carrito de compra.
+                            Sitio de presentación para una pastelería, desarrollado con React y TailwindCSS y desplegado
+                            en Vercel. Los productos se cargan desde un archivo de datos (productosData.js) en lugar de
+                            escribirse a mano en el HTML. Incluye un login con rutas protegidas en el frontend para
+                            acceder al perfil de usuario; la idea inicial era añadir un carrito de compra.
                         </p>
 
-                        <p class="proyecto-desc">
-                            <strong>Reto:</strong> Hacer el sitio accesible: etiquetas semánticas, contraste de colores adecuado y navegación completa con teclado, siguiendo las pautas WCAG 2.2 (nivel AA). Lo revisé con Lighthouse, WAVE y el comprobador de contraste de WebAIM.
-                        </p>
+                        <details class="proyecto-mas">
+                            <summary>
+                                <span class="si-cerrado">Ver más</span>
+                                <span class="si-abierto">Ver menos</span>
+                                <span class="visually-hidden"> sobre Silpaza</span>
+                                <svg class="ico" aria-hidden="true" focusable="false">
+                                    <use href="#i-chevron" />
+                                </svg>
+                            </summary>
+                            <div class="proyecto-extra">
+                                <p class="proyecto-desc"><strong>Reto:</strong> Hacer el sitio accesible: etiquetas
+                                    semánticas, contraste de colores adecuado y navegación completa con teclado,
+                                    siguiendo las pautas WCAG 2.2 (nivel AA). Lo revisé con Lighthouse, WAVE y el
+                                    comprobador de contraste de WebAIM.
+                                </p>
+                            </div>
+                        </details>
                     </div>
 
                     <div class="proyecto-links">
                         <a href="https://silpaza-bka4.vercel.app/home" class="proyecto-btn" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Ver demo en vivo</a>
-                        <a href="https://github.com/ScarlettToala/Silpaza.git" class="proyecto-btn secondary" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                            rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-external"></use>
+                            </svg> Ver demo en vivo</a>
+                        <a href="https://github.com/ScarlettToala/Silpaza.git" class="proyecto-btn secondary"
+                            target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-code"></use>
+                            </svg> Ver código</a>
                         <a href="src/video/Silpaza.mp4" class="proyecto-btn secondary" target="_blank"
-                            rel="noopener noreferrer"><i class="fa-solid fa-film" aria-hidden="true"></i> Ver vídeo</a>
+                            rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-film"></use>
+                            </svg> Ver vídeo</a>
+                    </div>
+                </article>
+
+                <article class="proyecto" data-category="fullstack">
+                    <div class="proyecto-info">
+                        <img src="src/img/Kntina.webp" alt="Página principal de Kntina" class="proyecto-img"
+                            loading="lazy">
+
+                        <h3 class="proyecto-titulo">Kntina</h3>
+
+                        <p class="proyecto-stack">
+                            HTML · CSS · JS · PHP · MySQL · LARAVEL · POSTMAN
+                        </p>
+
+                        <p class="proyecto-desc">
+                            Tienda online de comida para gatos que permite comprar según sus alergias e intolerancias.
+                            La desarrollé como prueba técnica para una empresa, con backend y frontend en Laravel, y
+                            probé la API con Postman. Sigue en desarrollo: lo último que añadí fue la selección de
+                            varias opciones a la vez y la combinación de tipos de comida con alérgenos.
+                        </p>
+
+                        <details class="proyecto-mas">
+                            <summary>
+                                <span class="si-cerrado">Ver más</span>
+                                <span class="si-abierto">Ver menos</span>
+                                <span class="visually-hidden"> sobre Kntina</span>
+                                <svg class="ico" aria-hidden="true" focusable="false">
+                                    <use href="#i-chevron" />
+                                </svg>
+                            </summary>
+                            <div class="proyecto-extra">
+                                <p class="proyecto-desc"><strong>Reto:</strong> Laravel no lo habíamos visto en clase,
+                                    solo PHP. Aprendí el framework por mi cuenta con tutoriales, configuré mi entorno de
+                                    desarrollo (PHP, Composer y Herd) y aprendí a usar Postman para probar la API. Pasé
+                                    de no conocer ninguna de las dos
+                                    herramientas a construir una aplicación funcional.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="proyecto-links">
+                        <a href="https://github.com/ScarlettToala/Kntina.git" class="proyecto-btn secondary"
+                            target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-code" />
+                            </svg> Ver código</a>
+                        <a href="src/video/Kntina.mp4" class="proyecto-btn" target="_blank"
+                            rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-film" />
+                            </svg> Ver vídeo</a>
+                    </div>
+                </article>
+
+                <article class="proyecto" data-category="fullstack">
+                    <div class="proyecto-info">
+                        <img src="src/img/CatalogoDeAnimales.webp"
+                            alt="Pantalla principal de la aplicación de gestión de animales" class="proyecto-img"
+                            loading="lazy">
+
+                        <h3 class="proyecto-titulo">Aplicación de Gestión de Animales</h3>
+
+                        <p class="proyecto-stack">
+                            VUE · QUASAR · NUXT 3 · DRIZZLE ORM · POSTGRE SQL · ANDROID (APK)
+                        </p>
+
+                        <p class="proyecto-desc">
+                            Aplicación web y móvil pensada para visitas a un zoo: permite registrar animales con foto,
+                            avistamiento y datos, organizados por categorías (arácnidos, mamíferos, insectos...).
+                            Frontend con Quasar/Vue y backend con Nuxt 3, usando Drizzle ORM y PostgreSQL. La compilé
+                            como app Android (APK).
+                        </p>
+
+                        <details class="proyecto-mas">
+                            <summary>
+                                <span class="si-cerrado">Ver más</span>
+                                <span class="si-abierto">Ver menos</span>
+                                <span class="visually-hidden"> sobre Gestión de Animales</span>
+                                <svg class="ico" aria-hidden="true" focusable="false">
+                                    <use href="#i-chevron" />
+                                </svg>
+                            </summary>
+                            <div class="proyecto-extra">
+                                <p class="proyecto-desc"><strong>Reto:</strong> Conectar Quasar con el backend de Nuxt y
+                                    guardar las fotos subidas.
+                                    Al ser un proyecto grande con muchas subcarpetas, tuve que organizar bien las rutas
+                                    y los nombres de archivos para asociar correctamente fotos, animales y usuarios. Era
+                                    tecnología nueva para mí. <strong>En desarrollo:</strong> el login ya funciona, y el
+                                    siguiente
+                                    paso es que cada usuario solo vea sus propios animales y fotos.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="proyecto-links">
+                        <a href="https://github.com/ScarlettToala/Proyecto-Quasar-frontend--Nuxt-backend-.git"
+                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                        <a href="src/video/CatalogoAnimales.mp4" class="proyecto-btn" target="_blank"
+                            rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-film" />
+                            </svg> Ver vídeo</a>
+                    </div>
+                </article>
+
+                <article class="proyecto" data-category="fullstack">
+                    <div class="proyecto-info">
+                        <img src="src/img/HundirLaFlota.png" alt="Página principal de Hundir la flota"
+                            class="proyecto-img" loading="lazy">
+
+                        <h3 class="proyecto-titulo">Hundir la flota</h3>
+
+                        <p class="proyecto-stack">
+                            HTML · CSS · JS · NODE
+                        </p>
+
+                        <p class="proyecto-desc">
+                            Juego clásico de Hundir la flota contra la CPU, conectado a un servidor Node. La partida se
+                            puede guardar: el servidor almacena el estado en un archivo JSON y entrega un ID con el que
+                            el jugador puede recuperarla más tarde. Estructuré la jugabilidad con una clase y usé el DOM
+                            para marcar los impactos en los barcos y mostrar el estado de la partida.
+                        </p>
+
+                        <details class="proyecto-mas">
+                            <summary>
+                                <span class="si-cerrado">Ver más</span>
+                                <span class="si-abierto">Ver menos</span>
+                                <span class="visually-hidden"> sobre Hundir la flota</span>
+                                <svg class="ico" aria-hidden="true" focusable="false">
+                                    <use href="#i-chevron" />
+                                </svg>
+                            </summary>
+                            <div class="proyecto-extra">
+                                <p class="proyecto-desc"><strong>Reto:</strong> Diseñar la IA que juega como CPU y
+                                    guardar y restaurar el estado completo de la partida desde un objeto JSON.
+                                </p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="proyecto-links">
+                        <a href="https://github.com/ScarlettToala/Hundir-La-Flota-2.0.git"
+                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
+                        <a href="src/video/HundirLaFlota.mp4" class="proyecto-btn" target="_blank"
+                            rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-film" />
+                            </svg> Ver vídeo</a>
                     </div>
                 </article>
 
@@ -331,7 +494,7 @@
             <div class="experiencia-contenedor">
                 <div class="experiencia-item">
                     <h3 class="experiencia-puesto">
-                        Desarrolladora Web - WordPress
+                        Desarrolladora Web - WordPress - Prácticas de empresa
                     </h3>
 
                     <div class="experiencia-meta">
@@ -390,8 +553,12 @@
                         </li>
                     </ul>
 
-                    <button class="experience-toggle" type="button">
-                        Ver más <i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i>
+                    <button class="experience-toggle" type="button" aria-controls="exp-wordpress">
+                        <span class="toggle-text">Ver más</span>
+                        <span class="visually-hidden"> de Accesos Nordeste</span>
+                        <svg class="ico" aria-hidden="true" focusable="false">
+                            <use href="#i-chevron" />
+                        </svg>
                     </button>
                 </div>
             </div>
@@ -456,8 +623,12 @@
                         </li>
                     </ul>
 
-                    <button class="experience-toggle" type="button">
-                        Ver más <i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i>
+                    <button class="experience-toggle" type="button" aria-controls="exp-ikea">
+                        <span class="toggle-text">Ver más</span>
+                        <span class="visually-hidden"> de IKEA</span>
+                        <svg class="ico" aria-hidden="true" focusable="false">
+                            <use href="#i-chevron" />
+                        </svg>
                     </button>
                 </div>
             </div>
@@ -516,8 +687,12 @@
                         </li>
                     </ul>
 
-                    <button class="experience-toggle" type="button">
-                        Ver más <i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i>
+                    <button class="experience-toggle" type="button" aria-controls="exp-corte-ingles">
+                        <span class="toggle-text">Ver más</span>
+                        <span class="visually-hidden"> de El Corte Inglés</span>
+                        <svg class="ico" aria-hidden="true" focusable="false">
+                            <use href="#i-chevron" />
+                        </svg>
                     </button>
                 </div>
             </div>
@@ -528,18 +703,17 @@
             <h2>¿Hablamos?</h2>
 
             <a href="mailto:sctoala@gmail.com" class="btn">
-                <img src="src/img/icono-correo.webp" alt="Icono de correo" >
+                <img src="src/img/icono-correo.webp" alt="Icono de correo">
                 sctoala@gmail.com
             </a>
             <a href="https://github.com/ScarlettToala" class="btn" target="_blank" rel="noopener noreferrer">
-                <img src="src/img/icono-github.webp" alt="Icono de GitHub" >
-                Scarlett Toala
+                <img src="src/img/icono-github.webp" alt="Icono de GitHub">
+                GitHub: Scarlett Toala
             </a>
 
-            <a href="https://www.linkedin.com/in/scarletttoala/" class="btn" target="_blank"
-                rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/scarletttoala/" class="btn" target="_blank" rel="noopener noreferrer">
                 <img src="src/img/icono-linkedin.png" alt="Icono de LinkedIn">
-                Scarlett Toala 
+                LinkedIn: Scarlett Toala
             </a>
         </section>
 
@@ -551,14 +725,18 @@
             <div class="cv-actions" role="toolbar" aria-label="Acciones del currículum">
                 <!-- Abrir en nueva pestaña -->
                 <a href="src/CV-ScarlettToala.pdf" id="verCurriculum" class="btn btn-primary" target="_blank"
-                    rel="noopener noreferrer" aria-label="Ver currículum en nueva pestaña">
-                    <i class="fa-solid fa-eye" aria-hidden="true"></i> Ver CV
+                    rel="noopener noreferrer">
+                    <svg class="ico" aria-hidden="true">
+                        <use xlink:href="#i-eye" />
+                    </svg> Ver CV
                 </a>
 
                 <!-- Forzar descarga -->
                 <a href="src/CV-ScarlettToala.pdf" id="descargarCurriculum" class="btn btn-secondary"
-                    download="CV-ScarlettToala.pdf" aria-label="Descargar currículum">
-                    <i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i> Descargar CV
+                    download="CV-ScarlettToala.pdf">
+                    <svg class="ico" aria-hidden="true">
+                        <use xlink:href="#i-download" />
+                    </svg> Descargar CV
                 </a>
             </div>
 
@@ -567,6 +745,11 @@
                 <div class="cv-card">
                     <iframe src="src/CV-ScarlettToala.pdf" title="Currículum de Scarlett Toala" class="cv-iframe"
                         loading="lazy">
+                        <a href="src/CV-ScarlettToala.pdf" target="_blank" rel="noopener noreferrer">
+                            <svg class="ico" aria-hidden="true">
+                                <use xlink:href="#i-external" />
+                            </svg> Abrir CV en nueva pestaña
+                        </a>
                     </iframe>
                 </div>
                 <p class="cv-note">Si el PDF no se muestra en móvil, usa el botón "Descargar CV" o ábrelo en el
