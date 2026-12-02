@@ -6,18 +6,20 @@
     <title>Portfolio | Scarlett Toala</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio de Scarlett Toala, desarrolladora web Full Stack junior: proyectos con React, Vue, Node.js y PHP.">
+        content="Portfolio de Scarlett Toala, desarrolladora web junior: proyectos con React, Vue, Node.js y PHP.">
     <meta name="theme-color" content="#0a0a0c">
     <link rel="icon"
         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💜%3C/text%3E%3C/svg%3E">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
     <script>document.documentElement.classList.add('js');</script>
     <script src="js/main.js" defer></script>
 </head>
 
 <body>
-
     <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
         <symbol id="i-eye" viewBox="0 0 24 24">
             <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
@@ -68,7 +70,7 @@
 
             <ul class="nav-menu" id="menu-principal">
                 <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <!-- <li><a href="#sobre-mi">Sobre mí</a></li> -->
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#skills">Stack</a></li>
                 <li><a href="#experiencia-laboral">Experiencia</a></li>
@@ -87,12 +89,12 @@
 
             <div class="btn-container">
                 <a href="#proyectos" class="btn-inicio"><svg class="ico" aria-hidden="true">
-                        <use xlink:href="#i-eye"></use>
+                        <use href="#i-eye"></use>
                     </svg> Ver
                     Proyectos</a>
 
-                <a href="src/CV-ScarlettToala.pdf" class="btn-inicio" download><svg class="ico" aria-hidden="true">
-                        <use xlink:href="#i-download" />
+                <a href="src/CV_ScarlettToala.pdf" class="btn-inicio" download><svg class="ico" aria-hidden="true">
+                        <use href="#i-download" />
                     </svg>
                     Descargar CV
                 </a>
@@ -116,12 +118,11 @@
             <h2>Proyectos</h2>
 
             <div class="filtros" role="group" aria-label="Filtrar proyectos">
-                <p class="visually-hidden" id="estado-filtro" role="status" aria-live="polite"></p>
-
                 <button type="button" data-filter="all" class="active" aria-pressed="true">Todos</button>
                 <button type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
                 <button type="button" data-filter="fullstack" aria-pressed="false">Full Stack</button>
             </div>
+            <p class="visually-hidden" id="estado-filtro" role="status" aria-live="polite"></p>
 
             <div class="grid-proyectos">
 
@@ -174,11 +175,11 @@
                         <a href="https://github.com/yenevielroberts/Internia-Plataforma-de-practicas-profesionales.git"
                             class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><svg class="ico"
                                 aria-hidden="true">
-                                <use xlink:href="#i-code"></use>
+                                <use href="#i-code"></use>
                             </svg> Ver código</a>
-                        <a href="src/video/Internia.mp4" class="proyecto-btn" target="_blank"
+                        <a href="https://youtu.be/qK6z4vU2Z8o" class="proyecto-btn" target="_blank"
                             rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-film"></use>
+                                <use href="#i-film"></use>
                             </svg> Ver vídeo</a>
                     </div>
                 </article>
@@ -223,15 +224,15 @@
                     <div class="proyecto-links">
                         <a href="https://silpaza-bka4.vercel.app/home" class="proyecto-btn" target="_blank"
                             rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-external"></use>
+                                <use href="#i-external"></use>
                             </svg> Ver demo en vivo</a>
                         <a href="https://github.com/ScarlettToala/Silpaza.git" class="proyecto-btn secondary"
                             target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-code"></use>
+                                <use href="#i-code"></use>
                             </svg> Ver código</a>
-                        <a href="src/video/Silpaza.mp4" class="proyecto-btn secondary" target="_blank"
+                        <a href="https://youtu.be/wM_NQ5s5VX4" class="proyecto-btn secondary" target="_blank"
                             rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-film"></use>
+                                <use href="#i-film"></use>
                             </svg> Ver vídeo</a>
                     </div>
                 </article>
@@ -277,11 +278,11 @@
                     <div class="proyecto-links">
                         <a href="https://github.com/ScarlettToala/Kntina.git" class="proyecto-btn secondary"
                             target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-code" />
+                                <use href="#i-code" />
                             </svg> Ver código</a>
-                        <a href="src/video/Kntina.mp4" class="proyecto-btn" target="_blank"
+                        <a href="https://youtu.be/4OfxNaA8Il8" class="proyecto-btn" target="_blank"
                             rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-film" />
+                                <use href="#i-film" />
                             </svg> Ver vídeo</a>
                     </div>
                 </article>
@@ -329,11 +330,13 @@
 
                     <div class="proyecto-links">
                         <a href="https://github.com/ScarlettToala/Proyecto-Quasar-frontend--Nuxt-backend-.git"
-                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><i
-                                class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/CatalogoAnimales.mp4" class="proyecto-btn" target="_blank"
+                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><svg class="ico"
+                                aria-hidden="true">
+                                <use href="#i-code"></use>
+                            </svg> Ver código</a>
+                        <a href="https://youtu.be/0VxVU-MJFIc" class="proyecto-btn" target="_blank"
                             rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-film" />
+                                <use href="#i-film" />
                             </svg> Ver vídeo</a>
                     </div>
                 </article>
@@ -375,11 +378,13 @@
 
                     <div class="proyecto-links">
                         <a href="https://github.com/ScarlettToala/Hundir-La-Flota-2.0.git"
-                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><i
-                                class="fa-solid fa-code" aria-hidden="true"></i> Ver código</a>
-                        <a href="src/video/HundirLaFlota.mp4" class="proyecto-btn" target="_blank"
+                            class="proyecto-btn secondary" target="_blank" rel="noopener noreferrer"><svg class="ico"
+                                aria-hidden="true">
+                                <use href="#i-code"></use>
+                            </svg> Ver código</a>
+                        <a href="https://youtu.be/N4wXwdPGevE" class="proyecto-btn" target="_blank"
                             rel="noopener noreferrer"><svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-film" />
+                                <use href="#i-film" />
                             </svg> Ver vídeo</a>
                     </div>
                 </article>
@@ -477,11 +482,6 @@
                     <span>GitHub</span>
                 </div>
 
-                <div class="skill-card">
-                    <img src="src/img/Figma.webp" class="icon" alt="" loading="lazy">
-                    <span>Figma</span>
-                </div>
-
             </div>
 
         </section>
@@ -507,7 +507,7 @@
                         </span>
                     </div>
 
-                    <ul class="experiencia-lista">
+                    <ul class="experiencia-lista" id="exp-wordpress">
                         <li>
                             Diseño y desarrollo de sitios web utilizando WordPress
                             y Elementor, creando páginas funcionales y adaptadas a
@@ -581,7 +581,7 @@
                         </span>
                     </div>
 
-                    <ul class="experiencia-lista">
+                    <ul class="experiencia-lista" id="exp-ikea">
                         <li>
                             Atención al cliente en punto de venta, garantizando una
                             experiencia de compra positiva y resolviendo incidencias
@@ -651,7 +651,7 @@
                         </span>
                     </div>
 
-                    <ul class="experiencia-lista">
+                    <ul class="experiencia-lista" id="exp-corte-ingles">
                         <li>
                             Atención en caja durante campaña navideña, gestionando
                             un alto volumen de clientes en periodos de máxima afluencia.
@@ -703,16 +703,16 @@
             <h2>¿Hablamos?</h2>
 
             <a href="mailto:sctoala@gmail.com" class="btn">
-                <img src="src/img/icono-correo.webp" alt="Icono de correo">
+                <img src="src/img/icono-correo.webp" alt="Icono de correo electrónico">
                 sctoala@gmail.com
             </a>
             <a href="https://github.com/ScarlettToala" class="btn" target="_blank" rel="noopener noreferrer">
-                <img src="src/img/icono-github.webp" alt="Icono de GitHub">
+                <img src="src/img/icono-github.webp" alt="">
                 GitHub: Scarlett Toala
             </a>
 
             <a href="https://www.linkedin.com/in/scarletttoala/" class="btn" target="_blank" rel="noopener noreferrer">
-                <img src="src/img/icono-linkedin.png" alt="Icono de LinkedIn">
+                <img src="src/img/icono-linkedin.png" alt="">
                 LinkedIn: Scarlett Toala
             </a>
         </section>
@@ -724,18 +724,18 @@
 
             <div class="cv-actions" role="toolbar" aria-label="Acciones del currículum">
                 <!-- Abrir en nueva pestaña -->
-                <a href="src/CV-ScarlettToala.pdf" id="verCurriculum" class="btn btn-primary" target="_blank"
+                <a href="src/CV_ScarlettToala.pdf" id="verCurriculum" class="btn btn-primary" target="_blank"
                     rel="noopener noreferrer">
                     <svg class="ico" aria-hidden="true">
-                        <use xlink:href="#i-eye" />
+                        <use href="#i-eye" />
                     </svg> Ver CV
                 </a>
 
                 <!-- Forzar descarga -->
-                <a href="src/CV-ScarlettToala.pdf" id="descargarCurriculum" class="btn btn-secondary"
-                    download="CV-ScarlettToala.pdf">
+                <a href="src/CV_ScarlettToala.pdf" id="descargarCurriculum" class="btn btn-secondary"
+                    download="CV_ScarlettToala.pdf">
                     <svg class="ico" aria-hidden="true">
-                        <use xlink:href="#i-download" />
+                        <use href="#i-download" />
                     </svg> Descargar CV
                 </a>
             </div>
@@ -743,11 +743,11 @@
 
             <div class="cv-container">
                 <div class="cv-card">
-                    <iframe src="src/CV-ScarlettToala.pdf" title="Currículum de Scarlett Toala" class="cv-iframe"
+                    <iframe src="src/CV_ScarlettToala.pdf" title="Currículum de Scarlett Toala" class="cv-iframe"
                         loading="lazy">
-                        <a href="src/CV-ScarlettToala.pdf" target="_blank" rel="noopener noreferrer">
+                        <a href="src/CV_ScarlettToala.pdf" target="_blank" rel="noopener noreferrer">
                             <svg class="ico" aria-hidden="true">
-                                <use xlink:href="#i-external" />
+                                <use href="#i-external" />
                             </svg> Abrir CV en nueva pestaña
                         </a>
                     </iframe>

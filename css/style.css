@@ -5,6 +5,7 @@
 :root {
     --primary: #ff69b4;
     --primary-light: #ffb3e6;
+    --primary-strong: #b5179e; 
 
     --secondary: #c084fc;
     --secondary-light: #e9d5ff;
@@ -234,12 +235,15 @@ body::before {
 
 .hero-section {
     min-height: 90vh;
-
+    
+    min-height: 90svh;
+    
     padding-top: 100px;
-
+    
     display: flex;
 
     justify-content: center;
+    
     align-items: center;
 }
 
@@ -309,7 +313,7 @@ section {
     padding: clamp(3rem, 6vw, 5rem) 1.25rem;
 }
 
-main > section + section {
+main>section+section {
     border-top: 1px solid var(--border-soft);
 }
 
@@ -630,10 +634,13 @@ main > section + section {
 
 .proyecto-links {
     display: flex;
-    flex-direction: column;
+
+    flex-wrap: wrap;
+
     gap: 0.75rem;
 
     margin-top: auto;
+
     padding-top: 1rem;
 }
 
@@ -668,8 +675,6 @@ main > section + section {
 .proyecto-img {
     width: 100%;
 
-    height: 200px;
-
     object-fit: cover;
 
     border-radius: 12px;
@@ -682,15 +687,18 @@ main > section + section {
 
 .proyecto-btn {
     display: flex;
+
     align-items: center;
+    
     justify-content: center;
+    
     gap: 0.5rem;
 
     padding: 0.6rem 1rem;
 
     background:
         linear-gradient(135deg,
-            var(--primary),
+            var(--primary-strong),
             var(--accent-strong));
 
     color: white;
@@ -735,14 +743,34 @@ main > section + section {
     cursor: pointer;
     list-style: none;
 }
-.proyecto-mas summary::-webkit-details-marker { display: none; }
-.proyecto-mas summary:hover { text-decoration: underline; }
-.proyecto-mas summary .ico { transition: transform 0.3s; }
-.proyecto-mas[open] summary .ico { transform: rotate(180deg); }
 
-.proyecto-mas .si-abierto { display: none; }
-.proyecto-mas[open] .si-abierto { display: inline; }
-.proyecto-mas[open] .si-cerrado { display: none; }
+.proyecto-mas summary::-webkit-details-marker {
+    display: none;
+}
+
+.proyecto-mas summary:hover {
+    text-decoration: underline;
+}
+
+.proyecto-mas summary .ico {
+    transition: transform 0.3s;
+}
+
+.proyecto-mas[open] summary .ico {
+    transform: rotate(180deg);
+}
+
+.proyecto-mas .si-abierto {
+    display: none;
+}
+
+.proyecto-mas[open] .si-abierto {
+    display: inline;
+}
+
+.proyecto-mas[open] .si-cerrado {
+    display: none;
+}
 
 .proyecto-extra {
     display: flex;
@@ -786,7 +814,7 @@ main > section + section {
 
     background:
         linear-gradient(135deg,
-            var(--primary),
+            var(--primary-strong),
             var(--accent-strong));
 
     color: white;
@@ -1214,69 +1242,55 @@ main > section + section {
     gap: 0.4rem;
     min-height: 44px;
 }
-.experience-toggle .ico { transition: transform 0.3s; }
-.experience-toggle[aria-expanded="true"] .ico { transform: rotate(180deg); }
+
+.experience-toggle .ico {
+    transition: transform 0.3s;
+}
+
+.experience-toggle[aria-expanded="true"] .ico {
+    transform: rotate(180deg);
+}
 
 
 /* ============ AJUSTES RESPONSIVE ============ */
 
-/* MÓVIL (base, menos de 768px) */
-.hero-section { min-height: 90vh; min-height: 90svh; }
-
-/* Si el menú es más alto que la pantalla (móvil apaisado), hace scroll */
-.nav-menu {
-    max-height: calc(100vh - 4.5rem);
-    max-height: calc(100dvh - 4.5rem);
-    overflow-y: auto;
+.menu-toggle {
+    min-width: 44px;
+    min-height: 44px;
 }
-.menu-toggle { min-width: 44px; min-height: 44px; }
 
-.proyecto-img { height: auto; aspect-ratio: 16 / 9; }
+.proyecto-img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
 
-/* Flex en vez de grid: la última tarjeta queda centrada si sobra una */
 .grid-proyectos {
-    display: flex;
-    align-items: flex-start;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
     gap: 1.5rem;
+    align-items: start;
 }
-.proyecto { flex: 1 1 100%; min-width: 0; }
+
+.proyecto-btn {
+    flex: 1 1 9rem;
+}
 
 /* En pantallas táctiles no hay "hover": evita tarjetas que se quedan levantadas */
 @media (hover: none) {
-    .proyecto:hover, .skill-card:hover, .experiencia-item:hover,
-    .btn-inicio:hover, .proyecto-btn:hover, #contacto .btn:hover,
-    .btn-primary:hover, .btn-secondary:hover {
+
+    .proyecto:hover,
+    .skill-card:hover,
+    .experiencia-item:hover,
+    .btn-inicio:hover,
+    .proyecto-btn:hover,
+    #contacto .btn:hover,
+    .btn-primary:hover,
+    .btn-secondary:hover {
         transform: none;
     }
 }
 
-/* TABLET (768px o más) */
-@media (min-width: 768px) {
-    h2 { font-size: 2rem; }
 
-    .nav-menu { max-height: none; overflow: visible; }
-
-    .proyecto { flex: 0 1 calc(50% - 0.75rem); }
-
-    #contacto {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        column-gap: 1rem;
-    }
-    #contacto h2 { flex-basis: 100%; }
-}
-
-/* ESCRITORIO (1024px o más) */
-@media (min-width: 1024px) {
-    h2 { font-size: 2.25rem; }
-
-    #proyectos { max-width: 1200px; }
-    .proyecto { flex: 0 1 calc(33.333% - 1rem); }
-    .proyecto-img { aspect-ratio: 16 / 10; }
-}
 
 
 .ico {
@@ -1367,22 +1381,38 @@ footer {
         width: auto;
     }
 
-    nav a {
-        width: auto;
-
-        padding: 0;
-
-        font-size: 1rem;
-    }
-
 
     /* Hero */
 
     .foto-perfil {
         width: 150px;
+
         height: 150px;
     }
 
+h2 {
+        font-size: 2rem;
+    }
+
+    .nav-menu {
+        max-height: calc(100vh - 4.5rem);
+        max-height: calc(100dvh - 4.5rem);
+        overflow-y: auto;
+        max-height: none;
+        overflow: visible;
+    }
+
+
+    #contacto {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 1rem;
+    }
+
+    #contacto h2 {
+        flex-basis: 100%;
+    }
 
     /* Secciones */
 
@@ -1406,22 +1436,6 @@ footer {
         flex-direction: row;
 
         gap: 1.5rem;
-    }
-
-
-    /* Proyectos */
-
-    .proyecto {
-        flex: 1 1 9rem;
-    }
-
-    .proyecto-links {
-        flex-direction: row;
-        flex-wrap: wrap; 
-    }
-
-    .proyecto-btn {
-        flex: 1;
     }
 
 
@@ -1506,6 +1520,15 @@ footer {
     .cv-iframe {
         height: 80vh;
     }
+
+    h2 {
+        font-size: 2.25rem;
+    }
+
+    #proyectos {
+        max-width: 1200px;
+    }
+
 }
 
 
